@@ -36,7 +36,7 @@ Example POST/PUT JSON body:
 
 ```json
 {
-  "name": "christian C. trimucha",
+  "name": "John mark Yecyec",
   "email": "chuantrimucha2016@gmail.com",
   "course": "BS Information Technology"
 }
